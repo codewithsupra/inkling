@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "lisbon-trip",
+    "title": "Lisbon trip",
+    "nodes": [
+      { "id": "lt-h1", "type": "heading1", "value": "Flights and stay" },
+      {
+        "id": "lt-1",
+        "type": "text",
+        "value": "We fly to Lisbon on May 14 and stay in a small apartment in Alfama for five nights."
+      },
+      {
+        "id": "lt-2",
+        "type": "list",
+        "value": "Book the tram 28 ride early in the morning"
+      },
+      { "id": "lt-h2", "type": "heading2", "value": "Food to try" },
+      {
+        "id": "lt-3",
+        "type": "text",
+        "value": "Pastel de nata at the bakery in Belem, grilled sardines, and bacalhau."
+      }
+    ]
+  },
+  {
+    "slug": "meeting-notes",
+    "title": "Weekly product meeting",
+    "nodes": [
+      { "id": "mn-h1", "type": "heading1", "value": "Decisions" },
+      {
+        "id": "mn-1",
+        "type": "text",
+        "value": "We agreed to postpone the mobile app launch to September because the payments integration is not finished."
+      },
+      {
+        "id": "mn-2",
+        "type": "list",
+        "value": "Priya owns the payments integration"
+      },
+      {
+        "id": "mn-3",
+        "type": "list",
+        "value": "Marcus will draft the new onboarding emails"
+      }
+    ]
+  },
+  {
+    "slug": "sourdough",
+    "title": "Sourdough recipe",
+    "nodes": [
+      { "id": "sd-h1", "type": "heading1", "value": "Ingredients" },
+      {
+        "id": "sd-1",
+        "type": "text",
+        "value": "500 grams bread flour, 350 grams water, 100 grams active starter, and 10 grams salt."
+      },
+      { "id": "sd-h2", "type": "heading2", "value": "Method" },
+      {
+        "id": "sd-2",
+        "type": "text",
+        "value": "Mix and rest for one hour, fold every thirty minutes, proof overnight in the fridge, then bake in a hot dutch oven."
+      }
+    ]
+  },
+  {
+    "slug": "reading-list",
+    "title": "Reading list",
+    "nodes": [
+      {
+        "id": "rl-1",
+        "type": "list",
+        "value": "Designing Data-Intensive Applications by Martin Kleppmann"
+      },
+      {
+        "id": "rl-2",
+        "type": "list",
+        "value": "The Pragmatic Programmer, to finish before summer"
+      },
+      {
+        "id": "rl-3",
+        "type": "text",
+        "value": "Next novel: a long science fiction book about a generation ship, recommended by Dana."
+      }
+    ]
+  },
+  {
+    "slug": "project-ideas",
+    "title": "Side project ideas",
+    "nodes": [
+      { "id": "pi-h1", "type": "heading1", "value": "Ideas" },
+      {
+        "id": "pi-1",
+        "type": "text",
+        "value": "A tiny app that turns voice memos into tidy notes using speech recognition."
+      },
+      {
+        "id": "pi-2",
+        "type": "text",
+        "value": "A browser extension that blocks distracting websites during focus sessions."
+      }
+    ]
+  },
+  {
+    "slug": "budget",
+    "title": "Monthly budget",
+    "nodes": [
+      { "id": "bu-h1", "type": "heading1", "value": "Spending" },
+      {
+        "id": "bu-1",
+        "type": "text",
+        "value": "Rent is 1200 euros, groceries around 300, and the gym membership costs 35 per month."
+      },
+      {
+        "id": "bu-2",
+        "type": "text",
+        "value": "Goal: save 400 euros every month for the emergency fund."
+      }
+    ]
+  }
+]

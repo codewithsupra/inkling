@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/bricolage-grotesque";
+
+/* ---------- Theme tokens ---------- */
+:root {
+  --canvas: #f6f7fa;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --line: #e4e7ee;
+  --ink: #13151c;
+  --muted: #666c7d;
+  --faint: #a4a9b8;
+  --accent: #2f5bff;
+  --accent-soft: rgb(47 91 255 / 0.1);
+  color-scheme: light;
+}
+
+.dark {
+  --canvas: #0d0f15;
+  --surface: #141720;
+  --raised: #1a1e29;
+  --line: #262b39;
+  --ink: #e8eaf1;
+  --muted: #8a90a3;
+  --faint: #545a6e;
+  --accent: #7b9bff;
+  --accent-soft: rgb(123 155 255 / 0.14);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display:
+    "Bricolage Grotesque Variable", "Geist Variable", ui-sans-serif, system-ui,
+    sans-serif;
+
+  --animate-node-in: node-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-pop-in: pop-in 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-rise: rise 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes node-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(-4px);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* ---------- Base ---------- */
+html {
+  background: var(--canvas);
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+[contenteditable] {
+  caret-color: var(--accent);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+/* Added for ~300ms when the theme flips so every colour eases together */
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color 300ms ease,
+    color 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Cited-block highlight (Ask citations) ---------- */
+.block-highlight {
+  animation: block-flash 1.6s ease-out;
+}
+
+@keyframes block-flash {
+  0%,
+  35% {
+    background: var(--accent-soft);
+    box-shadow: 0 0 0 4px var(--accent-soft);
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 4px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .block-highlight {
+    animation: none;
+    background: var(--accent-soft);
+  }
+}
