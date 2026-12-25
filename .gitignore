@@ -33,3 +33,6 @@ supabase/.temp
 
 # Netlify local state (contains location and local paths)
 .netlify
+.vercel
+.env*
+!.env.example

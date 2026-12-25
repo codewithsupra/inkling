@@ -4,7 +4,7 @@ A Notion-style notes app with two AI features, built end to end: auth, per-user 
 row-level security, image storage, autosave, and an AI layer that is quota-limited, streamed,
 retrieval-backed and safe by construction.
 
-**Live demo: https://inklingdev.netlify.app** — click **Try the demo**. No sign-up; you get a
+**Live demo: https://inkling-liard-two.vercel.app** — click **Try the demo**. No sign-up; you get a
 private workspace with sample notes.
 
 **Source: https://github.com/codewithsupra/inkling**
@@ -37,7 +37,7 @@ The result streams into a draft card. Nothing touches your page until you press 
 ## Stack
 
 React 19, Vite, TypeScript, Tailwind v4, dnd-kit, React Router · Supabase (Auth, Postgres with
-RLS, Storage, pgvector, Edge Functions) · Google Gemini API · Vitest · Netlify.
+RLS, Storage, pgvector, Edge Functions) · Google Gemini API · Vitest · Vercel.
 
 ## Architecture
 
@@ -146,7 +146,7 @@ docs/superpowers/    design doc and implementation plan
 6. Index any existing pages once by calling `index-page` with `{"type":"UPDATE","record":{"id":<page id>}}`
    and the `x-webhook-secret` header.
 7. Deploy the site: set `VITE_SUPABASE_URL` and `VITE_SUPABASE_API_KEY` in your host's environment
-   variables. `netlify.toml` already contains the build command and the single-page-app redirect.
+   variables. `vercel.json` already contains the build command and the single-page-app redirect.
 
 ## Tests
 
